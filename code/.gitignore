@@ -1,0 +1,6 @@
+voiceen/
+__pycache__/
+.vscode/
+*.pyc
+env/
+models/*
